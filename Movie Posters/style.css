@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    font-family:Poppins,sans-serif;
+    color: white;
+    padding: 20px;
+}
+.hero-section{
+ display: flex;
+ justify-content: center;
+ align-items: flex-start;
+flex-wrap: wrap; 
+gap: 16px;
+font-size: 1.1rem;
+margin: 10px 0 5px 0;
+}
+
+.poster{
+    width: 200px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(255,255,255,0.1);
+}
+.poster-card{
+    flex: 1 1 200px;
+    max-width: 250px;
+    text-align: center;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+.poster-card:hover{
+    transform: scale(1.05);
+    
+}

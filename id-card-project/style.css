@@ -1,0 +1,131 @@
+/*Style the background */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.card-container{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradien(135deg,#021b3a,#0baf8a);
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    padding: 20px;
+}
+/*style the ID Card */
+.id-card{
+    width: 340px;
+    background-color:white;
+    border-radius: 18px;
+    box-shadow:0 12px 28px rgb(0, 0, 0,0.45);
+    position: relative;
+    overflow: hidden;
+}
+/*header styling */
+.card-header{
+    background: linear-gradient(180deg,#08284a,#0a3a65);
+    padding: 28px 0 100px;
+    text-align: center;
+    color: white;
+}
+.card-header p{
+    color:white;
+    font-size: 16px;
+    margin: 10px;
+}
+
+.logo{
+width: 55px;
+height: 55px;
+border-radius: 50%;
+}
+
+/*profile photo styling */
+.photo-wrap{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top:155px;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background:#e5e5e5;
+    border: 5px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 18px rgb(0, 0, 0,0.25);
+    overflow: hidden;
+    z-index: 10;
+}
+
+.photo{
+    object-fit: cover;
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+
+}
+/* Body content styling*/
+.card-body{
+    padding: 90px 24px 20px;
+    text-align: center;
+}
+
+/*student info styling */
+.student-name{
+font-size: 20px;
+font-weight: bold;
+    margin-bottom: 6px;
+    color: #0b2742;
+}
+.college{
+    color: #334155;
+    font-size: 16px;
+}
+
+/*Divider & details */
+.divider{
+    width: 100%;
+    margin: 10px 0;
+    border: 0;
+    border-top: 1px solid #e6e9ee;
+}
+.details{
+    color: #344154;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+/*ID Number and barcode*/
+.id-line{
+    margin: 12px 0;
+    display: inline-block;
+    background: #07294b;
+    color: #fff;
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-weight: 700;
+}
+.id-label{
+    margin-right: 6px;
+    opacity: 0.9;
+    font-weight: 600;
+}
+.barcode{
+    margin: 18px auto 8px;
+    width: 60%;
+    height: 32px;
+    background-image: repeating-linear-gradient(90deg,#0b2742 0 4px, #fff 4px 8px);
+}
+.card-footer{
+    background: #f9fafb;
+    padding: 10px 18px;
+    text-align: center;
+    border-top: 1px solid #e6e9ee;
+}
+.footer-text{
+    color: #64748b;
+    font-size: 12px;
+}
