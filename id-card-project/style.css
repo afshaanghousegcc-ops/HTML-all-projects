@@ -9,7 +9,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: linear-gradien(135deg,#021b3a,#0baf8a);
+    background: linear-gradient(135deg,#021b3a,#0baf8a);
     font-family:Verdana, Geneva, Tahoma, sans-serif;
     padding: 20px;
 }
